@@ -17,7 +17,7 @@ def main():
         choice = input("Select an option: ").strip()
 
         if choice == '1':
-            calculator.run()
+            calculatorv0_2.run()
         elif choice == '2':
             notes.run()
         elif choice == '3':
