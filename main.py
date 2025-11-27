@@ -1,8 +1,8 @@
 # Main.py
 
-from modules import calculator
-from modules import notes
-from modules import timer
+from modules.Calculator import calculatorv0_2
+from modules.Notes import notes
+from modules.Timer import timer
 
 def show_menu():
     print("\n=== My Toolkit v0.1 ===")
