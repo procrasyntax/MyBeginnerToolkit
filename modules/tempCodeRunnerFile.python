@@ -1,2 +1,0 @@
-# This is a file to show gaylord Chris stupid python code
-print(f"([{1, 2, 3}])".format("Chris is gaylord"))
